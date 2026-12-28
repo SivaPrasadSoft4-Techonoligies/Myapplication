@@ -1,6 +1,6 @@
 FROM tomcat:8.5-jdk8
 
-MAINTAINER MithunTechnologies
+MAINTAINER SivaPrasadTechnologies
 
 COPY target/java-web-app*.war /usr/local/tomcat/webapps/java-web-app.war
 
